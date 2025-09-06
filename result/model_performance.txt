@@ -1,0 +1,43 @@
+Model: Random Forest Regressor
+Mean Squared Error: 2071.65578830121
+R-squared: 0.649354533005784
+Mean Absolute Error: 22.242266095915767
+Mean Absolute Percentage Error: 13.683997144756251
+Explained Variance Score: 0.6493944062887571
+
+Model: Support Vector Regressor
+Mean Squared Error: 2893.4403478533345
+R-squared: 0.5102604652170988
+Mean Absolute Error: 20.247488972740193
+Mean Absolute Percentage Error: 7.961218473666214
+Explained Variance Score: 0.5187059690982916
+
+Model: LightGBM Regressor
+Mean Squared Error: 2114.275367874155
+R-squared: 0.6421408045153445
+Mean Absolute Error: 22.903117418562335
+Mean Absolute Percentage Error: 13.488407640742057
+Explained Variance Score: 0.6421644649937586
+
+Model: XGBoost Regressor
+Mean Squared Error: 2288.8430207305114
+R-squared: 0.6125937356907037
+Mean Absolute Error: 24.664983451334383
+Mean Absolute Percentage Error: 15.352534862080686
+Explained Variance Score: 0.6125956592484167
+
+Model: Linear Regression
+Mean Squared Error: 2863.6089690433732
+R-squared: 0.5153096813141792
+Mean Absolute Error: 33.47495370342326
+Mean Absolute Percentage Error: 17.381137217472972
+Explained Variance Score: 0.5153418059228201
+
+Model: Decision Tree Regressor
+Mean Squared Error: 4186.992086089308
+R-squared: 0.29131576605601195
+Mean Absolute Error: 21.25601037851038
+Mean Absolute Percentage Error: 12.53603950745128
+Explained Variance Score: 0.2914939769480095
+
+Best model is: Random Forest Regressor with R-squared: 0.649354533005784
